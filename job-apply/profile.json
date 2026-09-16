@@ -1,0 +1,550 @@
+{
+  "version": 1,
+  "status": "confirmed",
+  "generated_at": "2026-09-16T09:51:40",
+  "source": {
+    "cv_path": "/home/zakaria/My/AI/omp-research/job-apply/cv/CV_Yunanda_Lesta_S_2026.pdf",
+    "cv_sha256": "160388a28369968b6fe9e9f7f3d89334a7c7e558bfb120e1cd93ee8d0b3f0c09",
+    "cv_pages": 2,
+    "extractor": "deterministic-lexicon"
+  },
+  "candidate": {
+    "name": {
+      "value": "Yunanda Lesta S.",
+      "source": "cv",
+      "evidence": "YUNANDA LESTA S."
+    },
+    "email": {
+      "value": "lestayunanda@gmail.com",
+      "source": "cv",
+      "evidence": "lestayunanda@gmail.com"
+    },
+    "phone": {
+      "value": "+62 851-1150-0180",
+      "source": "cv",
+      "evidence": "+62 851-1150-0180"
+    },
+    "linkedin": {
+      "value": "https://linkedin.com/in/yunandalesta",
+      "source": "cv",
+      "evidence": "linkedin.com/in/yunandalesta"
+    }
+  },
+  "role": {
+    "titles": [
+      {
+        "value": "Export-Import & Shipping Administration",
+        "source": "cv",
+        "evidence": "Export-Import & Shipping Administration | Shipping Officer"
+      },
+      {
+        "value": "Shipping Officer",
+        "source": "cv",
+        "evidence": "Export-Import & Shipping Administration | Shipping Officer"
+      },
+      {
+        "value": "Staff Export Import",
+        "source": "cv",
+        "evidence": "Staff Export Import                                                                                 July 2024 – Present"
+      },
+      {
+        "value": "Administration Sales and Stock",
+        "source": "cv",
+        "evidence": "Administration Sales and Stock                                                             July 2024 – December 2024"
+      }
+    ],
+    "strong_keywords": [
+      "export",
+      "import",
+      "exim",
+      "ekspor",
+      "impor",
+      "customs",
+      "kepabeanan",
+      "ppjk",
+      "freight",
+      "forwarding",
+      "pib",
+      "peb",
+      "clearing",
+      "clearance",
+      "shipping",
+      "ekspedisi",
+      "emkl",
+      "hs code",
+      "customs clearance",
+      "bill of lading",
+      "delivery order",
+      "freight forwarding",
+      "export import"
+    ],
+    "weak_keywords": [
+      "logistic",
+      "logistik",
+      "supply chain",
+      "document",
+      "administrasi",
+      "administration",
+      "warehouse",
+      "gudang",
+      "operational",
+      "operasional",
+      "staff admin",
+      "administration staff",
+      "trucking",
+      "trading",
+      "purchasing",
+      "procurement",
+      "finance administrasi"
+    ],
+    "sales_exclusions": [
+      "sales",
+      "marketing",
+      "business development",
+      "account executive",
+      "telesales",
+      "telemarketing"
+    ],
+    "seniority": {
+      "value": "staff",
+      "source": "derived",
+      "evidence": "judul CV cocok 'staff' di level_staff"
+    },
+    "experience_years": {
+      "value": 4,
+      "source": "derived",
+      "evidence": "rentang tanggal kerja di CV: November 2021 – January 2024 + July 2024 – December 2024 + July 2024 – Present -> digabung (rentang tumpang tindih/bulan berjalan dihitung sekali) = 52 bulan; 52 // 12 = 4 tahun"
+    },
+    "education": {
+      "value": "Bachelor of Management (B.Mgt.), Telkom University (October 2017 – October 2021)",
+      "source": "cv",
+      "evidence": "Bachelor of Management (B.Mgt.)                                                                      Bandung, Indonesia | Telkom University                                                                           October 2017 – October 2021"
+    },
+    "languages": [
+      {
+        "value": "Bahasa Indonesia — Native",
+        "source": "cv",
+        "evidence": "Bahasa Indonesia — Native | English — Professional (business correspondence, written and verbal)"
+      },
+      {
+        "value": "English — Professional",
+        "source": "cv",
+        "evidence": "Bahasa Indonesia — Native | English — Professional (business correspondence, written and verbal)"
+      }
+    ],
+    "ats_terms": [
+      {
+        "value": "PIB",
+        "source": "cv",
+        "evidence": "customs paperwork (PIB, PEB, PPJK, HS Code), customer billing, vendor invoice verification, operational fund"
+      },
+      {
+        "value": "PEB",
+        "source": "cv",
+        "evidence": "customs paperwork (PIB, PEB, PPJK, HS Code), customer billing, vendor invoice verification, operational fund"
+      },
+      {
+        "value": "PPJK",
+        "source": "cv",
+        "evidence": "customs paperwork (PIB, PEB, PPJK, HS Code), customer billing, vendor invoice verification, operational fund"
+      },
+      {
+        "value": "HS Code",
+        "source": "cv",
+        "evidence": "customs paperwork (PIB, PEB, PPJK, HS Code), customer billing, vendor invoice verification, operational fund"
+      },
+      {
+        "value": "Customs Clearance",
+        "source": "cv",
+        "evidence": "Handled import and export documentation including PIB and PEB submission follow-up, customs clearance (PPJK),"
+      },
+      {
+        "value": "EMKL",
+        "source": "cv",
+        "evidence": "Processing, Shipment Tracking, EMKL & Trucking Coordination, Data Entry Accuracy"
+      },
+      {
+        "value": "Bill of Lading",
+        "source": "cv",
+        "evidence": "300 Bills of Lading (BL) monthly while maintaining high data entry accuracy in fast-paced operations."
+      },
+      {
+        "value": "Delivery Order",
+        "source": "cv",
+        "evidence": "Logistics & Operations: Export & Import Procedures, Freight Forwarding, Shipping Administration, Delivery Order (DO)"
+      },
+      {
+        "value": "Statement of Account",
+        "source": "cv",
+        "evidence": "Verification, Statement of Account (SOA), Fund Settlement & Reconciliation, Petty Cash Management"
+      },
+      {
+        "value": "Freight Forwarding",
+        "source": "cv",
+        "evidence": "Detail-oriented Shipping Officer with 4+ years of experience in freight forwarding, export-import operations, shipping"
+      },
+      {
+        "value": "Export Import",
+        "source": "cv",
+        "evidence": "Detail-oriented Shipping Officer with 4+ years of experience in freight forwarding, export-import operations, shipping"
+      },
+      {
+        "value": "Trucking",
+        "source": "cv",
+        "evidence": "Processed and verified trucking vendor invoices, prepared Statement of Account (SOA) for vendor payments, and"
+      }
+    ],
+    "tool_terms": [
+      {
+        "value": "SAP",
+        "source": "cv",
+        "evidence": "Systems & Tools: SAP, ERP, Infor Nexus, e-SPS V14, PEB Systems, Accurate System, Microsoft Excel (Intermediate)"
+      },
+      {
+        "value": "ERP",
+        "source": "cv",
+        "evidence": "Systems & Tools: SAP, ERP, Infor Nexus, e-SPS V14, PEB Systems, Accurate System, Microsoft Excel (Intermediate)"
+      },
+      {
+        "value": "Infor Nexus",
+        "source": "cv",
+        "evidence": "Systems & Tools: SAP, ERP, Infor Nexus, e-SPS V14, PEB Systems, Accurate System, Microsoft Excel (Intermediate)"
+      },
+      {
+        "value": "e-SPS",
+        "source": "cv",
+        "evidence": "Systems & Tools: SAP, ERP, Infor Nexus, e-SPS V14, PEB Systems, Accurate System, Microsoft Excel (Intermediate)"
+      },
+      {
+        "value": "Accurate System",
+        "source": "cv",
+        "evidence": "Systems & Tools: SAP, ERP, Infor Nexus, e-SPS V14, PEB Systems, Accurate System, Microsoft Excel (Intermediate)"
+      },
+      {
+        "value": "Microsoft Excel",
+        "source": "cv",
+        "evidence": "Systems & Tools: SAP, ERP, Infor Nexus, e-SPS V14, PEB Systems, Accurate System, Microsoft Excel (Intermediate)"
+      }
+    ],
+    "employers": [
+      {
+        "value": "PT. F1 Logix Indonesia",
+        "source": "cv",
+        "evidence": "PT. F1 Logix Indonesia                                                                            Pancoran, South Jakarta"
+      },
+      {
+        "value": "PT. Mastar Perdana Indonesia",
+        "source": "cv",
+        "evidence": "PT. Mastar Perdana Indonesia                                                                                       Jakarta"
+      },
+      {
+        "value": "PT. Pan Brothers Tbk.",
+        "source": "cv",
+        "evidence": "PT. Pan Brothers Tbk.                                                                                       Central Java"
+      }
+    ]
+  },
+  "geo": {
+    "cities": [
+      "jakarta selatan",
+      "jakarta timur",
+      "south jakarta",
+      "east jakarta"
+    ],
+    "suburbs": [
+      "cawang",
+      "kramat jati",
+      "tebet",
+      "pancoran",
+      "kalibata",
+      "setiabudi",
+      "kuningan",
+      "mampang",
+      "pasar minggu",
+      "kebayoran",
+      "jatinegara",
+      "matraman",
+      "rawamangun",
+      "pasar rebo",
+      "ciracas",
+      "pesanggrahan",
+      "cilandak",
+      "gatot subroto",
+      "casablanca",
+      "duren tiga",
+      "menteng dalam",
+      "pela muda",
+      "karet",
+      "sudirman",
+      "tb simatupang",
+      "simprug",
+      "cililitan",
+      "cawang baru",
+      "kramatjati"
+    ],
+    "other_cities": [
+      "jakarta pusat",
+      "jakarta barat",
+      "jakarta utara",
+      "jakarta raya",
+      "jakarta, dki",
+      "dki jakarta",
+      "jakarta",
+      "central jakarta",
+      "west jakarta",
+      "north jakarta",
+      "greater jakarta"
+    ],
+    "exclude_patterns": [
+      "cakung",
+      "cikarang",
+      "karawang",
+      "bekasi",
+      "tangerang",
+      "serang",
+      "cilegon",
+      "bogor",
+      "depok",
+      "pulogadung"
+    ],
+    "source": "user",
+    "evidence": "profile_lib.DEFAULT_LEXICON.allowlist_cities/allowlist_suburbs/dki_cities + offscope_pattern; nilai awal dari jawaban pengguna 'Tidak - hanya Jabodetabek, prioritas Cawang / Jakarta Selatan' (bank jawaban field lamaran dihapus bersama fase apply)"
+  },
+  "salary": {
+    "min": 7000000,
+    "max": 9000000,
+    "max_reasonable": 12000000,
+    "currency": "IDR",
+    "source": "user",
+    "evidence": "jawaban pengguna 'Rp 7.000.000 - Rp 9.000.000' (bank jawaban field lamaran dihapus bersama fase apply); batas atas wajar 12000000 dari profile_lib.DEFAULT_LEXICON.salary_band.max_reasonable"
+  },
+  "level": {
+    "staff": [
+      "staff",
+      "officer",
+      "specialist",
+      "executive",
+      "admin",
+      "administrator",
+      "assistant",
+      "asisten",
+      "operator"
+    ],
+    "supervisor": [
+      "supervisor",
+      "spv",
+      "asst manager",
+      "assistant manager",
+      "team leader",
+      "leader",
+      "koordinator",
+      "coordinator"
+    ],
+    "manager": [
+      "manager",
+      "head",
+      "chief",
+      "direktur",
+      "director",
+      "gm "
+    ]
+  },
+  "industry_hints": [
+    "logistik",
+    "logistic",
+    "freight",
+    "forwarding",
+    "ekspedisi",
+    "cargo",
+    "shipping",
+    "trading",
+    "internasional",
+    "international",
+    "transport",
+    "trans",
+    "ekspor",
+    "impor",
+    "import",
+    "export",
+    "distribution",
+    "distribusi",
+    "supply chain",
+    "warehouse",
+    "gudang",
+    "maritim",
+    "pelayaran",
+    "customs",
+    "kepabeanan",
+    "jasa",
+    "manufaktur",
+    "industri",
+    "trading",
+    "niaga"
+  ],
+  "exclude_terms": {
+    "mandarin": [
+      "mandarin",
+      "chinese language",
+      "bahasa mandarin",
+      "中文",
+      "hsk"
+    ],
+    "internship": [
+      "internship",
+      "magang",
+      "ojt",
+      "praktek kerja",
+      "prakerin"
+    ],
+    "part-time": [
+      "part time",
+      "part-time",
+      "freelance",
+      "paruh waktu",
+      "harian lepas"
+    ]
+  },
+  "thresholds": {
+    "min_role_score": 15,
+    "top_n": 40,
+    "fresh_days_good": 14,
+    "fresh_days_ok": 30,
+    "max_required_experience": 5
+  },
+  "queries": {
+    "glints": {
+      "keywords": [
+        "export import",
+        "exim",
+        "ekspor impor",
+        "shipping officer",
+        "staff export import",
+        "freight forwarding",
+        "logistics staff",
+        "ppjk",
+        "customs clearance",
+        "kepabeanan",
+        "operasional impor",
+        "document export",
+        "administrasi ekspor",
+        "supply chain staff"
+      ],
+      "locations": [
+        {
+          "name": "Jakarta Selatan",
+          "id": "078b37b2-e791-4739-958e-c29192e5df3e"
+        },
+        {
+          "name": "Jakarta Timur",
+          "id": "3d6ac5e8-f12d-40cd-823d-44597402ea3b"
+        },
+        {
+          "name": "Jakarta",
+          "id": "78d63064-78a1-4577-8516-036a6c5e903e"
+        }
+      ]
+    },
+    "linkedin": {
+      "keywords": [
+        "export import",
+        "exim",
+        "ekspor impor",
+        "shipping officer",
+        "staff export import",
+        "freight forwarding",
+        "logistics staff",
+        "ppjk",
+        "customs clearance",
+        "kepabeanan",
+        "operasional impor",
+        "document export",
+        "administrasi ekspor",
+        "supply chain staff"
+      ],
+      "locations": [
+        {
+          "name": "Jakarta Selatan",
+          "id": "078b37b2-e791-4739-958e-c29192e5df3e"
+        },
+        {
+          "name": "Jakarta Timur",
+          "id": "3d6ac5e8-f12d-40cd-823d-44597402ea3b"
+        },
+        {
+          "name": "Jakarta",
+          "id": "78d63064-78a1-4577-8516-036a6c5e903e"
+        }
+      ],
+      "time_ranges": [
+        "r604800",
+        "r2592000"
+      ]
+    },
+    "jobstreet": {
+      "keywords": [
+        "export import",
+        "exim",
+        "ekspor impor",
+        "shipping officer",
+        "staff export import",
+        "freight forwarding",
+        "logistics staff",
+        "ppjk",
+        "customs clearance",
+        "kepabeanan",
+        "operasional impor",
+        "document export",
+        "administrasi ekspor",
+        "supply chain staff"
+      ],
+      "locations": [
+        "Jakarta Selatan",
+        "Jakarta Timur"
+      ]
+    },
+    "kalibrr": {
+      "keywords": [
+        "export import",
+        "exim",
+        "ekspor impor",
+        "shipping officer",
+        "staff export import",
+        "freight forwarding",
+        "logistics staff",
+        "ppjk",
+        "customs clearance",
+        "kepabeanan",
+        "operasional impor",
+        "document export",
+        "administrasi ekspor",
+        "supply chain staff"
+      ],
+      "locations": [
+        "Indonesia",
+        "Jakarta"
+      ]
+    },
+    "dealls": {
+      "keywords": [
+        "export import",
+        "exim",
+        "ekspor impor",
+        "shipping officer",
+        "staff export import",
+        "freight forwarding",
+        "logistics staff",
+        "ppjk",
+        "customs clearance",
+        "kepabeanan",
+        "operasional impor",
+        "document export",
+        "administrasi ekspor",
+        "supply chain staff"
+      ],
+      "locations": [
+        "Nasional"
+      ],
+      "location_filter_supported": false
+    }
+  }
+}

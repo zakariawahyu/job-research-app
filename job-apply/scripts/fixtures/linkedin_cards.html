@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LinkedIn Jobs fixture: 1,234 results</title>
+</head>
+<body>
+<!--
+  job-apply/scripts/fixtures/linkedin_cards.html
+
+  Offline fixture for linkedin_extract.js / sweep_linkedin.js. It mimics just the
+  parts of the LinkedIn Jobs search-results DOM the extractor touches, with known
+  expectations. Open it with:
+      await browser.open({ name: "fixture", url: "file://<abs path>/linkedin_cards.html" })
+      const src = read("job-apply/scripts/linkedin_extract.js");
+      await tab.run(src + "\nreturn extractLinkedInCards();")
+
+  It contains 4 x div.base-card:
+    #1 "Export Import Staff"    href="/jobs/view/12345/?refId=abc"        -> kept
+    #2 "Warehouse Supervisor"   href absolute ".../jobs/view/67890/?..."  -> kept
+    #3 "Export Import Staff (Promoted)" same /jobs/view/12345, other query
+                                -> DROPPED: duplicate URL after query-string strip
+    #4 "Internal memo"          no <a> at all                            -> SKIPPED: anchor guard
+
+  Expected result: n === 2, cards.length === 2, total contains "1,234".
+-->
+<div class="results-context-header">
+  <h1 class="results-context-header__job-count">1,234 results</h1>
+</div>
+
+<ul class="jobs-search__results-list">
+  <li>
+    <div class="base-card">
+      <a class="base-card__full-link" href="/jobs/view/12345/?refId=abc&amp;trackingId=1">
+        <span class="sr-only">Export Import Staff</span>
+      </a>
+      <div class="base-search-card__info">
+        <h3 class="base-search-card__title">Export Import Staff</h3>
+        <h4 class="base-search-card__subtitle">
+          <a class="hidden-nested-link" href="/company/pt-contoh-logistik">PT Contoh Logistik</a>
+        </h4>
+        <div class="base-search-card__metadata">
+          <span class="job-search-card__location">Jakarta Selatan, Indonesia</span>
+          <span class="job-search-card__salary-info">Rp 6.000.000 - Rp 7.500.000/bulan</span>
+          <time class="job-search-card__listdate" datetime="2026-09-11">3 days ago</time>
+        </div>
+      </div>
+    </div>
+  </li>
+
+  <li>
+    <div class="base-card">
+      <a class="base-card__full-link" href="https://www.linkedin.com/jobs/view/67890/?trackingId=zzz">
+        <span class="sr-only">Warehouse Supervisor</span>
+      </a>
+      <div class="base-search-card__info">
+        <h3 class="base-search-card__title">Warehouse Supervisor</h3>
+        <h4 class="base-search-card__subtitle">
+          <a class="hidden-nested-link" href="/company/pt-maju-bersama">PT Maju Bersama</a>
+        </h4>
+        <div class="base-search-card__metadata">
+          <span class="job-search-card__location">Bekasi, West Java, Indonesia</span>
+          <span class="job-search-card__salary-info">Rp 8.000.000 - Rp 10.000.000/bulan</span>
+          <time class="job-search-card__listdate" datetime="2026-09-13">1 day ago</time>
+        </div>
+      </div>
+    </div>
+  </li>
+
+  <li>
+    <div class="base-card">
+      <a class="base-card__full-link" href="/jobs/view/12345/?refId=promoted">
+        <span class="sr-only">Export Import Staff (Promoted)</span>
+      </a>
+      <div class="base-search-card__info">
+        <h3 class="base-search-card__title">Export Import Staff (Promoted)</h3>
+        <h4 class="base-search-card__subtitle">
+          <a class="hidden-nested-link" href="/company/pt-contoh-logistik">PT Contoh Logistik</a>
+        </h4>
+        <div class="base-search-card__metadata">
+          <span class="job-search-card__location">Jakarta Selatan, Indonesia</span>
+          <time class="job-search-card__listdate" datetime="2026-09-12">2 days ago</time>
+        </div>
+      </div>
+    </div>
+  </li>
+
+  <li>
+    <div class="base-card">
+      <div class="base-search-card__info">
+        <h3 class="base-search-card__title">Internal memo: no anchor here</h3>
+        <div class="base-search-card__metadata">
+          <span class="job-search-card__location">Nowhere</span>
+        </div>
+      </div>
+    </div>
+  </li>
+</ul>
+
+<p class="fixture-note">Static fixture: 2 unique job URLs, 1 duplicate, 1 decoy.</p>
+</body>
+</html>
