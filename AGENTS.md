@@ -58,6 +58,7 @@ PDF+DOCX and fails the build on ATS rules (2 pages, <400 KB, keywords, single
 | `job-apply/listings.csv` / `.md` | the deliverables |
 | `job-apply/profile/` | Chrome user-data-dirs (logins) + `chrome.log`/`chrome.pid` |
 | `job-apply/scripts/adapters/*.js` | per-portal URL grammar + card extractor (one per platform) |
+| `job-apply/scripts/push_to_app.py` | bridge: replays `raw/*.json` into the app's `POST /api/import` |
 | `job-apply/scripts/profile_lib.py` | shared lexicon, `queries_for()`, validate, `cv_text()` |
 | `job-apply/inbox/` | CV drop zone |
 
@@ -72,17 +73,23 @@ PDF+DOCX and fails the build on ATS rules (2 pages, <400 KB, keywords, single
 - New/changed adapter: run it against a real page and check the produced
   `raw/<platform>.json` record shape (`kw loc tpr url n cards total finalUrl`).
 
-## Roadmap — app version
+## App version — `jobquest/` (built)
 
-The user plans a proper app over this pipeline. When designing it:
+Next.js 15 app over the same pipeline; deploy target Vercel (free) + Neon/Supabase
+Postgres (set `DATABASE_URL`; falls back to local `.data/jobquest.db` via
+`node:sqlite`). Per-user accounts, CV upload → profile derivation, async
+per-user crawl (Vercel Cron `*/30` + per-user interval; one portal staggered per
+tick), suggestion ranking, apply-tracking UI.
 
-- Reuse, don't rewrite: `profile_lib.py` + `build_listings.py` are already
-  pure-function stdlib modules (good library core). Sweep stays browser-bound —
-  portals need a real logged-in Chrome/CDP session; expect the human login step
-  to remain manual.
-- Preserve the tracker semantics of `listings.csv` (user statuses win).
-- Keep the pipeline contract `profile.json → raw/*.json → listings` — the app
-  UI should be a thin layer over these files, so scripted and app use stay
-  interchangeable.
-- The detailed per-file design docs live in each script's header comment — read
-  them before reimplementing behaviour.
+- Scoring/dedupe/tracker semantics are a 1:1 port of `build_listings.py`
+  (`jobquest/src/lib/core.mjs`); regressions live in `src/lib/core.test.mjs`
+  (`npm test`). Proven equivalent by replaying `raw/*.json` → identical top-40
+  rank+score vs the reference `listings.csv`.
+- Hosted crawlers: glints (hydrate JSON), dealls (public API), kalibrr (hydrate
+  JSON), linkedin (guest API). **JobStreet stays 403 from servers** — feed it
+  with `python3 job-apply/scripts/push_to_app.py --base <url> --key <api_key>`
+  after a local sweep (per-user API key in the app's Pengaturan page).
+- Keep the `profile.json` contract byte-compatible in both directions
+  (`GET /api/cv` downloads it; `POST /api/profile` accepts an edited one).
+- When changing the Python lexicon/scoring, mirror it into
+  `jobquest/src/lib/lexicon.mjs` / `core.mjs` and re-run both test suites.

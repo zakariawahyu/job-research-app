@@ -2,24 +2,22 @@
  {
   "kw": "export import",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=export%20import",
-  "n": 2,
-  "totalFromApi": 2,
+  "n": 1,
   "cards": [
    {
     "title": "Export Import Staff - Pekalongan Area",
     "company": "Pou Chen Group Indonesia",
+    "url": "https://dealls.com/loker/export-import-staff-pekalongan-area~pou-chen-group-indonesia",
     "loc": "Pekalongan Regency",
     "salary": "",
-    "date": "4 days ago",
-    "url": "https://dealls.com/loker/export-import-staff-pekalongan-area~pou-chen-group-indonesia",
-    "text": "Penuh waktu · On-site · Pekalongan Regency · Tidak Ditampilkan | Minimum Diploma degree in international Trade or any major. Able to use MS Office (Word, Excel, PowerPoint) and basic computer skill. Focused and detail-minded Familiar with English skill is a plus Good communication and | Skills: Export, working in teams, SAP / ERP System, Local Import, Subcon",
-    "id": "6aa214aae08a2b00138648a7",
+    "salaryRange": null,
+    "date": "18 days ago",
     "postedAt": "2026-09-10T02:23:38.149Z",
-    "postedAgeDays": 4,
+    "postedAgeDays": 18,
     "employmentType": "Penuh waktu",
     "workplaceType": "On-site",
-    "salaryRange": null,
     "skills": [
      "Export",
      "working in teams",
@@ -27,88 +25,70 @@
      "Local Import",
      "Subcon"
     ],
+    "id": "6aa214aae08a2b00138648a7",
     "closed": false,
     "externalPlatformApplyUrl": null,
-    "lastActivelyHiringAt": "2026-09-14T04:11:24.859Z",
-    "detailedText": "Minimum Diploma degree in international Trade or any major. Able to use MS Office (Word, Excel, PowerPoint) and basic computer skill. Focused and detail-minded Familiar with English skill is a plus Good communication and problem solving skills Familiar with IT Inventory system, CEISA 4.0 and SAP system is a plus Familliar with kind of custum document (BC) such us: BC 2.6.1, BC 2.6.2, BC 2.7, BC 4.0, BC 4.1 is a plus Working placement for Pekalongan, Central Java \nConduct customs declaration process for local or sub-contract of Bonded Zone for manufacture company Check and make sure all cargo delivery declaration process is running smoothly Conduct communicate with supervisors, factory staffs, customs officers, and etc. Provide, review, compare and analyze data for any internal or external needs such as Customs/ or Tax audit"
-   },
-   {
-    "title": "Import & Export Staff (Surabaya)",
-    "company": "Vectorlabs Indonesia",
-    "loc": "Surabaya",
-    "salary": "Rp5.500.000 – 6.000.000",
-    "date": "140 days ago",
-    "url": "https://dealls.com/loker/export-and-import-staff-surabaya~vectorlabscoid",
-    "text": "Penuh waktu · On-site · Surabaya · Rp5.500.000 – 6.000.000 | Pendidikan minimal S1 (Internasional Bisnis/Logistik/Transportasi). Memahami prosedur ekspor-impor dan regulasi bea cukai terbaru. Mahir dalam bahasa Inggris secara lisan maupun tulisan. Teliti dalam memeriksa detail dok | Skills: Export Import, Negotiation & Vendor Management, Logistics & Supply Chain Management, Customs Compliance & Re",
-    "id": "69eed32abe716300126a3bae",
-    "postedAt": "2026-04-27T03:08:26.105Z",
-    "postedAgeDays": 140,
-    "employmentType": "Penuh waktu",
-    "workplaceType": "On-site",
-    "salaryRange": {
-     "start": 5500000,
-     "end": 6000000
-    },
-    "skills": [
-     "Export Import",
-     "Negotiation & Vendor Management",
-     "Logistics & Supply Chain Management",
-     "Customs Compliance & Regulations",
-     "Import/Export Licensing",
-     "International Trade Documentation"
-    ],
-    "closed": false,
-    "externalPlatformApplyUrl": null,
-    "lastActivelyHiringAt": "2026-09-14T04:09:27.619Z",
-    "detailedText": "Pendidikan minimal S1 (Internasional Bisnis/Logistik/Transportasi). Memahami prosedur ekspor-impor dan regulasi bea cukai terbaru. Mahir dalam bahasa Inggris secara lisan maupun tulisan. Teliti dalam memeriksa detail dokumen internasional (Invoicing, BL, COO). \nMengelola seluruh dokumen legalitas ekspor dan impor perusahaan. Berkoordinasi dengan forwarder, bea cukai, dan pihak pelayaran. Memantau status pengiriman barang hingga tiba di lokasi tujuan. Memastikan seluruh regulasi kepabeanan (HS Code, Pajak, dll) dipenuhi. Menyelesaikan kendala administratif di lapangan (port/customs) secara solutif. Menjaga hubungan profesional dengan pihak instansi terkait. Memastikan efisiensi biaya logistik pengiriman internasional. Menyusun laporan status pengiriman barang secara berkala ke manajemen."
+    "lastActivelyHiringAt": "2026-09-28T04:29:39.168Z",
+    "detailedText": "Minimum Diploma degree in international Trade or any major. Able to use MS Office (Word, Excel, PowerPoint) and basic computer skill. Focused and detail-minded Familiar with English skill is a plus Good communication and problem solving skills Familiar with IT Inventory system, CEISA 4.0 and SAP system is a plus Familliar with kind of custum document (BC) such us: BC 2.6.1, BC 2.6.2, BC 2.7, BC 4.0, BC 4.1 is a plus Working placement for Pekalongan, Central Java \nConduct customs declaration process for local or sub-contract of Bonded Zone for manufacture company Check and make sure all cargo delivery declaration process is running smoothly Conduct communicate with supervisors, factory staffs, customs officers, and etc. Provide, review, compare and analyze data for any internal or external needs such as Customs/ or Tax audit",
+    "text": "Penuh waktu · On-site · Pekalongan Regency · Tidak Ditampilkan | Minimum Diploma degree in international Trade or any major. Able to use MS Office (Word, Excel, PowerPoint) and basic computer skill. Focused and detail-minded Familiar with English skill is a plus Good communication and | Skills: Export, working in teams, SAP / ERP System, Local Import, Subcon"
    }
-  ]
+  ],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:41:20.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "exim",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=exim",
   "n": 0,
-  "totalFromApi": 0,
-  "cards": []
+  "cards": [],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:41:25.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "ekspor impor",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=ekspor%20impor",
   "n": 0,
-  "totalFromApi": 0,
-  "cards": []
+  "cards": [],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:41:34.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "shipping officer",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=shipping%20officer",
   "n": 0,
-  "totalFromApi": 0,
-  "cards": []
+  "cards": [],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:41:43.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "staff export import",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=staff%20export%20import",
-  "n": 2,
-  "totalFromApi": 2,
+  "n": 1,
   "cards": [
    {
     "title": "Export Import Staff - Pekalongan Area",
     "company": "Pou Chen Group Indonesia",
+    "url": "https://dealls.com/loker/export-import-staff-pekalongan-area~pou-chen-group-indonesia",
     "loc": "Pekalongan Regency",
     "salary": "",
-    "date": "4 days ago",
-    "url": "https://dealls.com/loker/export-import-staff-pekalongan-area~pou-chen-group-indonesia",
-    "text": "Penuh waktu · On-site · Pekalongan Regency · Tidak Ditampilkan | Minimum Diploma degree in international Trade or any major. Able to use MS Office (Word, Excel, PowerPoint) and basic computer skill. Focused and detail-minded Familiar with English skill is a plus Good communication and | Skills: Export, working in teams, SAP / ERP System, Local Import, Subcon",
-    "id": "6aa214aae08a2b00138648a7",
+    "salaryRange": null,
+    "date": "18 days ago",
     "postedAt": "2026-09-10T02:23:38.149Z",
-    "postedAgeDays": 4,
+    "postedAgeDays": 18,
     "employmentType": "Penuh waktu",
     "workplaceType": "On-site",
-    "salaryRange": null,
     "skills": [
      "Export",
      "working in teams",
@@ -116,151 +96,149 @@
      "Local Import",
      "Subcon"
     ],
+    "id": "6aa214aae08a2b00138648a7",
     "closed": false,
     "externalPlatformApplyUrl": null,
-    "lastActivelyHiringAt": "2026-09-14T04:11:24.859Z",
-    "detailedText": "Minimum Diploma degree in international Trade or any major. Able to use MS Office (Word, Excel, PowerPoint) and basic computer skill. Focused and detail-minded Familiar with English skill is a plus Good communication and problem solving skills Familiar with IT Inventory system, CEISA 4.0 and SAP system is a plus Familliar with kind of custum document (BC) such us: BC 2.6.1, BC 2.6.2, BC 2.7, BC 4.0, BC 4.1 is a plus Working placement for Pekalongan, Central Java \nConduct customs declaration process for local or sub-contract of Bonded Zone for manufacture company Check and make sure all cargo delivery declaration process is running smoothly Conduct communicate with supervisors, factory staffs, customs officers, and etc. Provide, review, compare and analyze data for any internal or external needs such as Customs/ or Tax audit"
-   },
-   {
-    "title": "Import & Export Staff (Surabaya)",
-    "company": "Vectorlabs Indonesia",
-    "loc": "Surabaya",
-    "salary": "Rp5.500.000 – 6.000.000",
-    "date": "140 days ago",
-    "url": "https://dealls.com/loker/export-and-import-staff-surabaya~vectorlabscoid",
-    "text": "Penuh waktu · On-site · Surabaya · Rp5.500.000 – 6.000.000 | Pendidikan minimal S1 (Internasional Bisnis/Logistik/Transportasi). Memahami prosedur ekspor-impor dan regulasi bea cukai terbaru. Mahir dalam bahasa Inggris secara lisan maupun tulisan. Teliti dalam memeriksa detail dok | Skills: Export Import, Negotiation & Vendor Management, Logistics & Supply Chain Management, Customs Compliance & Re",
-    "id": "69eed32abe716300126a3bae",
-    "postedAt": "2026-04-27T03:08:26.105Z",
-    "postedAgeDays": 140,
-    "employmentType": "Penuh waktu",
-    "workplaceType": "On-site",
-    "salaryRange": {
-     "start": 5500000,
-     "end": 6000000
-    },
-    "skills": [
-     "Export Import",
-     "Negotiation & Vendor Management",
-     "Logistics & Supply Chain Management",
-     "Customs Compliance & Regulations",
-     "Import/Export Licensing",
-     "International Trade Documentation"
-    ],
-    "closed": false,
-    "externalPlatformApplyUrl": null,
-    "lastActivelyHiringAt": "2026-09-14T04:09:27.619Z",
-    "detailedText": "Pendidikan minimal S1 (Internasional Bisnis/Logistik/Transportasi). Memahami prosedur ekspor-impor dan regulasi bea cukai terbaru. Mahir dalam bahasa Inggris secara lisan maupun tulisan. Teliti dalam memeriksa detail dokumen internasional (Invoicing, BL, COO). \nMengelola seluruh dokumen legalitas ekspor dan impor perusahaan. Berkoordinasi dengan forwarder, bea cukai, dan pihak pelayaran. Memantau status pengiriman barang hingga tiba di lokasi tujuan. Memastikan seluruh regulasi kepabeanan (HS Code, Pajak, dll) dipenuhi. Menyelesaikan kendala administratif di lapangan (port/customs) secara solutif. Menjaga hubungan profesional dengan pihak instansi terkait. Memastikan efisiensi biaya logistik pengiriman internasional. Menyusun laporan status pengiriman barang secara berkala ke manajemen."
+    "lastActivelyHiringAt": "2026-09-28T04:29:39.168Z",
+    "detailedText": "Minimum Diploma degree in international Trade or any major. Able to use MS Office (Word, Excel, PowerPoint) and basic computer skill. Focused and detail-minded Familiar with English skill is a plus Good communication and problem solving skills Familiar with IT Inventory system, CEISA 4.0 and SAP system is a plus Familliar with kind of custum document (BC) such us: BC 2.6.1, BC 2.6.2, BC 2.7, BC 4.0, BC 4.1 is a plus Working placement for Pekalongan, Central Java \nConduct customs declaration process for local or sub-contract of Bonded Zone for manufacture company Check and make sure all cargo delivery declaration process is running smoothly Conduct communicate with supervisors, factory staffs, customs officers, and etc. Provide, review, compare and analyze data for any internal or external needs such as Customs/ or Tax audit",
+    "text": "Penuh waktu · On-site · Pekalongan Regency · Tidak Ditampilkan | Minimum Diploma degree in international Trade or any major. Able to use MS Office (Word, Excel, PowerPoint) and basic computer skill. Focused and detail-minded Familiar with English skill is a plus Good communication and | Skills: Export, working in teams, SAP / ERP System, Local Import, Subcon"
    }
-  ]
+  ],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:42:10.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "freight forwarding",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=freight%20forwarding",
   "n": 0,
-  "totalFromApi": 0,
-  "cards": []
+  "cards": [],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:42:17.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "logistics staff",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=logistics%20staff",
-  "n": 0,
-  "totalFromApi": 0,
-  "cards": []
+  "n": 1,
+  "cards": [
+   {
+    "title": "Logistics & Inventory Staff",
+    "company": "Hebe Beauty Indonesia",
+    "url": "https://dealls.com/loker/logistics-and-inventory-staff~hebe-beauty-indonesia",
+    "loc": "Jakarta Utara",
+    "salary": "",
+    "salaryRange": null,
+    "date": "6 days ago",
+    "postedAt": "2026-09-21T06:30:51.105Z",
+    "postedAgeDays": 6,
+    "employmentType": "Penuh waktu",
+    "workplaceType": "On-site",
+    "skills": [
+     "Data Administration",
+     "MS Office (Excel, PowerPoint, Word)"
+    ],
+    "id": "6ab0cf1beaaab4001280750b",
+    "closed": false,
+    "externalPlatformApplyUrl": null,
+    "lastActivelyHiringAt": "2026-09-28T04:41:23.058Z",
+    "detailedText": "Able to work under pressure. Good communication and coordination skills. Proficient in Microsoft Office (Excel, Word, etc.) Experience using Lark and other AI tools to create tracking tables, project tracking systems, or simple systems is preferred. Candidates with a background in data processing, Mathematics, Computer Science, or related fields are preferred. \nMonitor and track stock movement at the HQ warehouse, including monthly stock verification. Maintain and update inventory records and documentation. Handle and track SPP and AWB-related documents and information. Monitor and maintain fixed asset (FA) records across assigned areas. Support daily logistics and operational activities. Coordinate and follow up with relevant teams to ensure tasks and projects are completed properly. Assist with other administrative and operational tasks as required.",
+    "text": "Penuh waktu · On-site · Jakarta Utara · Tidak Ditampilkan | Able to work under pressure. Good communication and coordination skills. Proficient in Microsoft Office (Excel, Word, etc.) Experience using Lark and other AI tools to create tracking tables, project tracking systems, or | Skills: Data Administration, MS Office (Excel, PowerPoint, Word)"
+   }
+  ],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:42:35.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "ppjk",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=ppjk",
   "n": 0,
-  "totalFromApi": 0,
-  "cards": []
+  "cards": [],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:42:45.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "customs clearance",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=customs%20clearance",
-  "n": 1,
-  "totalFromApi": 1,
-  "cards": [
-   {
-    "title": "Customs Clearance Import Assistant Manager",
-    "company": "MR.DIY Indonesia",
-    "loc": "Jakarta",
-    "salary": "",
-    "date": "38 days ago",
-    "url": "https://dealls.com/loker/custom-clearance-assistant-manager~mr-diy-indonesia",
-    "text": "Penuh waktu · On-site · Jakarta · Tidak Ditampilkan | Bachelor Degree from any majors Having min 5 years exeperience as Custom Clearance or PPJK Having experience in custom clearance at port area Excellent verbal and written communication in English Having Customs brokerage | Skills: Communication",
-    "id": "6a742e95795dbb00128a5b6b",
-    "postedAt": "2026-08-06T06:49:57.700Z",
-    "postedAgeDays": 38,
-    "employmentType": "Penuh waktu",
-    "workplaceType": "On-site",
-    "salaryRange": null,
-    "skills": [
-     "Communication"
-    ],
-    "closed": false,
-    "externalPlatformApplyUrl": null,
-    "lastActivelyHiringAt": "2026-09-14T04:10:37.896Z",
-    "detailedText": "Bachelor Degree from any majors Having min 5 years exeperience as Custom Clearance or PPJK Having experience in custom clearance at port area Excellent verbal and written communication in English Having Customs brokerage license preferred WIlling to have offline interview on the head office \nSupervising employees during day to day task Review paperwork and documents to ensure handling, storage charges, and customs fees are billed correctly Regulatory and Legislation, know hot in terms of customs operations Develop and manage the department budget Resolve problems Analyze and develop SOP Reportin"
-   }
-  ]
+  "n": 0,
+  "cards": [],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:42:49.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "kepabeanan",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=kepabeanan",
   "n": 0,
-  "totalFromApi": 0,
-  "cards": []
+  "cards": [],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:42:54.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "operasional impor",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=operasional%20impor",
   "n": 0,
-  "totalFromApi": 0,
-  "cards": []
+  "cards": [],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:43:05.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "document export",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=document%20export",
   "n": 0,
-  "totalFromApi": 0,
-  "cards": []
+  "cards": [],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:43:16.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "administrasi ekspor",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=administrasi%20ekspor",
   "n": 0,
-  "totalFromApi": 0,
-  "cards": []
+  "cards": [],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:43:26.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "supply chain staff",
   "loc": "Nasional",
+  "tpr": "",
   "url": "https://dealls.com/loker?search=supply%20chain%20staff",
   "n": 1,
-  "totalFromApi": 1,
   "cards": [
    {
     "title": "Supply Chain Management Staff",
     "company": "PT Akasha Wira International, Tbk",
+    "url": "https://dealls.com/loker/supply-chain-management-staff-1~pt-akasha-wira-international-tbk",
     "loc": "Jakarta Selatan",
     "salary": "",
-    "date": "14 days ago",
-    "url": "https://dealls.com/loker/supply-chain-management-staff-1~pt-akasha-wira-international-tbk",
-    "text": "Penuh waktu · On-site · Jakarta Selatan · Tidak Ditampilkan | Candidate at least Bachelor 's degree in any Major Master in Excell and Data analysis At least 1 Years in related field (Cycle Planner/Supply & Demand Planning) Applicants must be willing to work in TB. Simatupang - Jaka | Skills: work collaboratively, written communication skills, working together in a team, well planned, working attit",
-    "id": "6a94e6f9dd20e900114bd41b",
+    "salaryRange": null,
+    "date": "28 days ago",
     "postedAt": "2026-08-31T02:29:13.608Z",
-    "postedAgeDays": 14,
+    "postedAgeDays": 28,
     "employmentType": "Penuh waktu",
     "workplaceType": "On-site",
-    "salaryRange": null,
     "skills": [
      "work collaboratively",
      "written communication skills",
@@ -269,12 +247,17 @@
      "working attitude",
      "work discipline"
     ],
+    "id": "6a94e6f9dd20e900114bd41b",
     "closed": false,
     "externalPlatformApplyUrl": null,
-    "lastActivelyHiringAt": "2026-09-14T03:35:04.092Z",
-    "detailedText": "Candidate at least Bachelor 's degree in any Major Master in Excell and Data analysis At least 1 Years in related field (Cycle Planner/Supply & Demand Planning) Applicants must be willing to work in TB. Simatupang - Jakarta Selatan. \n- Monitoring SLA - Monitoring Fix Delivery Schedule - Explore new Warehouse - Explore new Factory - Review kebutuhan truck untuk pengiriman dan setting jadwal pengiriman sesuai area"
+    "lastActivelyHiringAt": "2026-09-28T04:42:59.276Z",
+    "detailedText": "Candidate at least Bachelor 's degree in any Major Master in Excell and Data analysis At least 1 Years in related field (Cycle Planner/Supply & Demand Planning) Applicants must be willing to work in TB. Simatupang - Jakarta Selatan. \n- Monitoring SLA - Monitoring Fix Delivery Schedule - Explore new Warehouse - Explore new Factory - Review kebutuhan truck untuk pengiriman dan setting jadwal pengiriman sesuai area",
+    "text": "Penuh waktu · On-site · Jakarta Selatan · Tidak Ditampilkan | Candidate at least Bachelor 's degree in any Major Master in Excell and Data analysis At least 1 Years in related field (Cycle Planner/Supply & Demand Planning) Applicants must be willing to work in TB. Simatupang - Jaka | Skills: work collaboratively, written communication skills, working together in a team, well planned, working attit"
    }
-  ]
+  ],
+  "platform": "dealls",
+  "scraped_at": "2026-09-28T04:43:37.000Z",
+  "scraper": "scrape_portals.py"
  },
  {
   "kw": "import",
